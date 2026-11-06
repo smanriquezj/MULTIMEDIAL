@@ -2,7 +2,7 @@
 
 #### Exploración creativa de arte, tecnología y medios digitales interactivos
 
-13/03
+#### 13/03
 Ejercicio 1
 
 https://smanriquezj.github.io/MULTIMEDIAL/w/index.html
