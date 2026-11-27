@@ -1,16 +1,29 @@
+<img src="w/img/IMG_6925.gif" width="auto" height="auto" />
+
 # MULTIMEDIAL
 
 #### Exploración creativa de arte, tecnología y medios digitales interactivos
 
-#### 13/03
-Ejercicio 1
+### INDICE
+1.  [UNIDAD 1](#unidad-1)
+*  [Ejercicio 1](#unidad-1)
+*  [Mi primera página web](#mi-primera-página-web)
+* [Link página](#link-a-mi-página)
 
-https://smanriquezj.github.io/MULTIMEDIAL/w/index.html
+2. [UNIDAD 2](#unidad-2)
+* [L-System](#l-system)
+* [Mapping](#mapping)
+* [IA ComfyUI](#ia-comfyui)
+ 
+<br>
 
 https://mauricixx.github.io/multimedial/
 
+<br>
 
-```
+# Unidad 1
+Ejercicio 1
+```js
 <!DOCTYPE html>
 <!-- Indica al navegador que este documento usa HTML5 -->
 
@@ -83,9 +96,9 @@ MULTIMEDIAL
 
 17/04
 
-Index
+## Mi primera página web
 
-```
+```js
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -144,7 +157,7 @@ a{
 
 Obra
 
-```
+```js
 <!DOCTYPE html>
 <html>
 <head>
@@ -246,3 +259,63 @@ Obra
 </body>
 </html>
 ```
+## Link a Mi página
+Accede desde [aquí](https://smanriquezj.github.io/MULTIMEDIAL/w/index.html)
+
+# Unidad 2
+### TouchDesigner
+ Es una plataforma de programación visual basada en nodos para crear contenido multimedia.<br>
+#### Ejercicios realizados:
+* [Point](#point)
+* [L-System](#l-system)
+* [Mapping](#mapping)
+* [IA ComfyUI](#ia-comfyui)
+
+Carpeta [ejercicios](https://drive.google.com/drive/folders/1z7uf6OWBfG0n-ABauSQdkl3qirsw6Ol-)
+
+## Point
+### Visual:
+<img src="w/img/point.process.png" width="auto" height="auto" />
+<img src="w/img/point.pant.png" width="auto" height="auto" />
+
+## L-System
+
+### Visual primer ejercicio:
+<img src="w/img/arbolito1.pant.png" width="auto" height="auto" />
+<img src="w/img/arbolito1.process.png" width="auto" height="auto" /> 
+
+
+### Visual segundo ejercicio:
+<img src="w/img/arbolito2.pant.png" width="auto" height="auto" />
+<img src="w/img/arbolito2.process.png" width="auto" height="auto" />
+
+
+### Visual tercer ejercicio:
+<img src="w/img/arbolito3.pant.png" width="auto" height="auto" />
+<img src="w/img/arbolito3.process.png" width="auto" height="auto" />
+
+## Mapping
+
+### Visual:
+<img src="w/img/mappeo.pant.png" width="auto" height="auto" />
+<img src="w/img/mappeo.process.png" height="auto" /> 
+
+## IA ComfyUI
+ComfyUi es una plataforma y motor visual de inteligencia artificial basado en nodos para generar y editar imágenes, videos, audios y modelos 3D.
+Nosotros en clases experimentamos con creación de imagenes de distintos formatos, con una guía para crear prompts:<br>
+Idea central<br>
+Sujeto principal<br>
+Acción o relación<br>
+Espacio<br>
+Apariencia visual<br>
+Composición y la cámara<br>
+Atmósfera<br>
+Restricciones<br>
+
+A partir de esto, creé imágenes sobre paisajes:
+
+<img src="w/img/comfy_img.png" width="auto" height="auto" />
+<img src="w/img/comfy1.png" width="auto" height="auto" />
+<img src="w/img/comfy2.png" width="auto" height="auto" />
+
+Carpeta con el total de las [imágenes](https://drive.google.com/drive/folders/1Dg1FqmBt-xSghwHiykzKTYyBZ3br3T6v)
