@@ -301,7 +301,7 @@ Carpeta [ejercicios](https://drive.google.com/drive/folders/1z7uf6OWBfG0n-ABauSQ
 <img src="w/img/mappeo.process.png" height="auto" /> 
 
 ## IA ComfyUI
-ComfyUi es una plataforma y motor visual de inteligencia artificial basado en nodos para generar y editar imágenes, videos, audios y modelos 3D.
+ComfyUI es una plataforma y motor visual de inteligencia artificial basado en nodos para generar y editar imágenes, videos, audios y modelos 3D.
 Nosotros en clases experimentamos con creación de imagenes de distintos formatos, con una guía para crear prompts:<br>
 Idea central<br>
 Sujeto principal<br>
